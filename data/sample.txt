@@ -1,0 +1,1 @@
+Retrieval-Augmented Generation (RAG) is a technique that enhances Large Language Models by retrieving relevant information from external knowledge sources before generating responses. This approach reduces hallucinations and improves factual accuracy.
